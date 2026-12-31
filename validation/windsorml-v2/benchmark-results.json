@@ -1,0 +1,220 @@
+{
+  "dataset_revision": "ba7e66955650b2ff0482517f256d84c1eda815e7",
+  "source_bytes_sha256": {
+    "geo": "c0b224cd872fab96c7100c3d3731ed5c5e9996aaef7792352995dbe63cf9edf8",
+    "force": "521b290f3df7f38b3e475f83c330e7511dfdd288b8544b5711d225fe07cb0d9d",
+    "manifest": "0dc6f1801a9a3e7ee5a26c5ac5c465333495f1455525db1cc2caefcbfd0cfb02"
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "sklearn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  },
+  "features": [
+    "ratio_length_back_fast",
+    "ratio_height_nose_windshield",
+    "ratio_height_fast_back",
+    "side_taper",
+    "clearance",
+    "bottom_taper_angle",
+    "frontal_area"
+  ],
+  "splits": {
+    "full": {
+      "counts": {
+        "train": 276,
+        "val": 33,
+        "test": 35
+      },
+      "targets": {
+        "cd": {
+          "selected_by_validation": "ridge",
+          "models": {
+            "mean": {
+              "hyperparameter": null,
+              "validation": {
+                "rmse": 0.026450109867583053,
+                "mae": 0.020847992938704967,
+                "r2": -0.02848673951410885
+              },
+              "test": {
+                "rmse": 0.03405815333349766,
+                "mae": 0.025381120859981905,
+                "r2": -0.07632904876365187
+              }
+            },
+            "ridge": {
+              "hyperparameter": 100,
+              "validation": {
+                "rmse": 0.023435227762906123,
+                "mae": 0.01835735463534436,
+                "r2": 0.19261236612944
+              },
+              "test": {
+                "rmse": 0.02768616067075755,
+                "mae": 0.021240650892302364,
+                "r2": 0.2887400768359055
+              }
+            },
+            "gradient_boosting": {
+              "hyperparameter": 3,
+              "validation": {
+                "rmse": 0.023920639867327568,
+                "mae": 0.020106815273974916,
+                "r2": 0.1588192581704344
+              },
+              "test": {
+                "rmse": 0.024828055715822136,
+                "mae": 0.01960433700033461,
+                "r2": 0.4280101907815339
+              }
+            }
+          }
+        },
+        "cl": {
+          "selected_by_validation": "gradient_boosting",
+          "models": {
+            "mean": {
+              "hyperparameter": null,
+              "validation": {
+                "rmse": 0.32625805040209377,
+                "mae": 0.2766923558529753,
+                "r2": -0.018423598355938653
+              },
+              "test": {
+                "rmse": 0.3125775788843648,
+                "mae": 0.2493872315611773,
+                "r2": -0.015869584598637854
+              }
+            },
+            "ridge": {
+              "hyperparameter": 0.01,
+              "validation": {
+                "rmse": 0.281216727775121,
+                "mae": 0.22696162849023843,
+                "r2": 0.2433617683908168
+              },
+              "test": {
+                "rmse": 0.27264311520602813,
+                "mae": 0.23302854592677238,
+                "r2": 0.2271212220853378
+              }
+            },
+            "gradient_boosting": {
+              "hyperparameter": 2,
+              "validation": {
+                "rmse": 0.2624001441897668,
+                "mae": 0.21042965828292132,
+                "r2": 0.3412295359635167
+              },
+              "test": {
+                "rmse": 0.25235867205114626,
+                "mae": 0.20298517643222216,
+                "r2": 0.3378463481978189
+              }
+            }
+          }
+        }
+      }
+    },
+    "geometry": {
+      "counts": {
+        "train": 239,
+        "val": 34,
+        "test": 71
+      },
+      "targets": {
+        "cd": {
+          "selected_by_validation": "ridge",
+          "models": {
+            "mean": {
+              "hyperparameter": null,
+              "validation": {
+                "rmse": 0.02593090436580112,
+                "mae": 0.021642691206233765,
+                "r2": -0.07793014085973815
+              },
+              "test": {
+                "rmse": 0.045375663920563365,
+                "mae": 0.03262993628345545,
+                "r2": -0.12041007888327293
+              }
+            },
+            "ridge": {
+              "hyperparameter": 10,
+              "validation": {
+                "rmse": 0.019690050547633252,
+                "mae": 0.015540321742312943,
+                "r2": 0.3784888120434845
+              },
+              "test": {
+                "rmse": 0.037534941959834534,
+                "mae": 0.02645829281907239,
+                "r2": 0.23334050418403518
+              }
+            },
+            "gradient_boosting": {
+              "hyperparameter": 1,
+              "validation": {
+                "rmse": 0.02474187442993491,
+                "mae": 0.019844244852887338,
+                "r2": 0.01865777574187999
+              },
+              "test": {
+                "rmse": 0.03816860180366733,
+                "mae": 0.026720761201020786,
+                "r2": 0.20723672316101138
+              }
+            }
+          }
+        },
+        "cl": {
+          "selected_by_validation": "gradient_boosting",
+          "models": {
+            "mean": {
+              "hyperparameter": null,
+              "validation": {
+                "rmse": 0.25867745204855813,
+                "mae": 0.1989518026572386,
+                "r2": -0.0009932465782154232
+              },
+              "test": {
+                "rmse": 0.4180954227275794,
+                "mae": 0.32468330220850744,
+                "r2": -0.2381353015874732
+              }
+            },
+            "ridge": {
+              "hyperparameter": 0.01,
+              "validation": {
+                "rmse": 0.20880073068529234,
+                "mae": 0.1663645753440642,
+                "r2": 0.34780415662145414
+              },
+              "test": {
+                "rmse": 0.3687336086670985,
+                "mae": 0.30977610205114636,
+                "r2": 0.036963543883545724
+              }
+            },
+            "gradient_boosting": {
+              "hyperparameter": 3,
+              "validation": {
+                "rmse": 0.1727415823505666,
+                "mae": 0.13102418480720093,
+                "r2": 0.5536168573728828
+              },
+              "test": {
+                "rmse": 0.3703574498209449,
+                "mae": 0.28151207111287524,
+                "r2": 0.028462763969529292
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
